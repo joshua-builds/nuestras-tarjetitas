@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feliz Navidad, Mel</title>
+<meta name="claude:search" content="Un álbum navideño de tarjetas con fotos y mensajes escritos a mano, en tonos rosa pastel con nieve cayendo. Se recorre como un carrusel, deslizando o con flechas, una tarjeta a la vez.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbe4ea,#2b1820);--bg2:light-dark(#f6d3dd,#3a2029);--ink:light-dark(#3a2a2e,#f8e8ee);--acc:light-dark(#b4475e,#f3a9bb);--pine:light-dark(#3f7a5e,#8fd0ad)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:linear-gradient(var(--bg),var(--bg2));color:var(--ink);font:17px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.snow i{position:absolute;top:-30px;color:#fff;opacity:.85;font-style:normal;text-shadow:0 0 6px rgba(180,71,94,.35);animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(180deg)}}
+header{position:relative;z-index:1;text-align:center;padding:28px 16px 6px}
+h1{font:600 clamp(40px,9vw,58px)/1.05 Caveat,cursive;margin:0;color:var(--acc)}
+header p{margin:6px auto 0;max-width:30em}
+.garland{display:flex;justify-content:center;gap:14px;margin-top:10px}
+.garland span{width:12px;height:12px;border-radius:50%;background:var(--acc)}
+.garland span:nth-child(3n+2){background:var(--pine)}.garland span:nth-child(3n){background:#e8c26a}
+</style>
+<div class="snow" aria-hidden="true"><i style="left:0%;animation-delay:-0.0s;animation-duration:9s;font-size:10px">✦</i><i style="left:37%;animation-delay:-1.7s;animation-duration:12s;font-size:15px">✦</i><i style="left:74%;animation-delay:-3.4s;animation-duration:15s;font-size:20px">✦</i><i style="left:11%;animation-delay:-5.1s;animation-duration:11s;font-size:13px">✦</i><i style="left:48%;animation-delay:-6.8s;animation-duration:14s;font-size:18px">✦</i><i style="left:85%;animation-delay:-8.5s;animation-duration:10s;font-size:11px">✦</i><i style="left:22%;animation-delay:-10.2s;animation-duration:13s;font-size:16px">✦</i><i style="left:59%;animation-delay:-11.9s;animation-duration:9s;font-size:21px">✦</i><i style="left:96%;animation-delay:-1.6s;animation-duration:12s;font-size:14px">✦</i><i style="left:33%;animation-delay:-3.3s;animation-duration:15s;font-size:19px">✦</i><i style="left:70%;animation-delay:-5.0s;animation-duration:11s;font-size:12px">✦</i><i style="left:7%;animation-delay:-6.7s;animation-duration:14s;font-size:17px">✦</i><i style="left:44%;animation-delay:-8.4s;animation-duration:10s;font-size:10px">✦</i><i style="left:81%;animation-delay:-10.1s;animation-duration:13s;font-size:15px">✦</i><i style="left:18%;animation-delay:-11.8s;animation-duration:9s;font-size:20px">✦</i><i style="left:55%;animation-delay:-1.5s;animation-duration:12s;font-size:13px">✦</i><i style="left:92%;animation-delay:-3.2s;animation-duration:15s;font-size:18px">✦</i><i style="left:29%;animation-delay:-4.9s;animation-duration:11s;font-size:11px">✦</i><i style="left:66%;animation-delay:-6.6s;animation-duration:14s;font-size:16px">✦</i><i style="left:3%;animation-delay:-8.3s;animation-duration:10s;font-size:21px">✦</i><i style="left:40%;animation-delay:-10.0s;animation-duration:13s;font-size:14px">✦</i><i style="left:77%;animation-delay:-11.7s;animation-duration:9s;font-size:19px">✦</i><i style="left:14%;animation-delay:-1.4s;animation-duration:12s;font-size:12px">✦</i><i style="left:51%;animation-delay:-3.1s;animation-duration:15s;font-size:17px">✦</i><i style="left:88%;animation-delay:-4.8s;animation-duration:11s;font-size:10px">✦</i><i style="left:25%;animation-delay:-6.5s;animation-duration:14s;font-size:15px">✦</i></div>
+<header>
+<h1>Feliz Navidad, Mel</h1>
+<p>Aquí guardé todas nuestras tarjetitas. Desliza para verlas.</p>
+<div class="garland" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+</header>
+<style>
+main{position:relative;z-index:1;max-width:620px;margin:0 auto;padding:16px 16px 40px}
+.track{list-style:none;margin:0;padding:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:16px}
+.track::-webkit-scrollbar{display:none}
+.track li{flex:0 0 100%;scroll-snap-align:center;display:flex;justify-content:center}
+.track img{display:block;width:100%;max-width:440px;height:auto;border-radius:18px;box-shadow:0 10px 30px rgba(90,40,55,.25)}
+.nav{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:18px}
+.nav button{width:52px;height:52px;border-radius:50%;border:0;background:var(--acc);color:#fff;font-size:26px;cursor:pointer}
+.nav button:focus-visible{outline:3px solid var(--pine);outline-offset:3px}
+#count{font-weight:700;min-width:5em;text-align:center}
+footer{position:relative;z-index:1;text-align:center;padding:0 16px 40px;font:600 28px/1.2 Caveat,cursive;color:var(--acc)}
+</style>
+<main>
+<ul class="track" id="track">
+<li><img src="tarjeta-a01.jpg" alt="Tarjetita 1 de 21" width="561" height="794" ></li>
+<li><img src="tarjeta-a02.jpg" alt="Tarjetita 2 de 21" width="561" height="794" ></li>
+<li><img src="tarjeta-a03.jpg" alt="Tarjetita 3 de 21" width="561" height="794" loading="lazy"></li>
+<li><img src="tarjeta-a04.jpg" alt="Tarjetita 4 de 21" width="561" height="794" loading="lazy"></li>
+<li><img src="tarjeta-a05.jpg" alt="Tarjetita 5 de 21" width="561" height="794" loading="lazy"></li>
+<li><img src="tarjeta-a06.jpg" alt="Tarjetita 6 de 21" width="561" height="794" loading="lazy"></li>
+<li><img src="tarjeta-a07.jpg" alt="Tarjetita 7 de 21" width="561" height="794" loading="lazy"></li>
+<li><img src="tarjeta-a08.jpg" alt="Tarjetita 8 de 21" width="561" height="794" loading="lazy"></li>
+<li><img src="tarjeta-b01.jpg" alt="Tarjetita 9 de 21" width="561" height="794" loading="lazy"></li>
+<li><img src="tarjeta-b02.jpg" alt="Tarjetita 10 de 21" width="561" height="794" loading="lazy"></li>
+<li><img src="tarjeta-b03.jpg" alt="Tarjetita 11 de 21" width="561" height="794" loading="lazy"></li>
+<li><img src="tarjeta-b04.jpg" alt="Tarjetita 12 de 21" width="561" height="794" loading="lazy"></li>
+<li><img src="tarjeta-b05.jpg" alt="Tarjetita 13 de 21" width="561" height="794" loading="lazy"></li>
+<li><img src="tarjeta-b06.jpg" alt="Tarjetita 14 de 21" width="561" height="794" loading="lazy"></li>
+<li><img src="tarjeta-b07.jpg" alt="Tarjetita 15 de 21" width="561" height="794" loading="lazy"></li>
+<li><img src="tarjeta-b08.jpg" alt="Tarjetita 16 de 21" width="561" height="794" loading="lazy"></li>
+<li><img src="tarjeta-b09.jpg" alt="Tarjetita 17 de 21" width="561" height="794" loading="lazy"></li>
+<li><img src="tarjeta-b10.jpg" alt="Tarjetita 18 de 21" width="561" height="794" loading="lazy"></li>
+<li><img src="tarjeta-b11.jpg" alt="Tarjetita 19 de 21" width="561" height="794" loading="lazy"></li>
+<li><img src="tarjeta-b12.jpg" alt="Tarjetita 20 de 21" width="561" height="794" loading="lazy"></li>
+<li><img src="tarjeta-b13.jpg" alt="Tarjetita 21 de 21" width="561" height="794" loading="lazy"></li>
+</ul>
+<div class="nav">
+<button id="prev" aria-label="Tarjeta anterior">&#8249;</button>
+<span id="count">1 / 21</span>
+<button id="next" aria-label="Tarjeta siguiente">&#8250;</button>
+</div>
+</main>
+<footer>Con cariño, Joshua</footer>
+<script>
+{
+const t=document.getElementById('track'),n=t.children.length,c=document.getElementById('count');
+const cur=()=>Math.round(t.scrollLeft/(t.clientWidth+16));
+const go=i=>{i=Math.max(0,Math.min(n-1,i));t.children[i].scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'})};
+document.getElementById('prev').addEventListener('click',()=>go(cur()-1));
+document.getElementById('next').addEventListener('click',()=>go(cur()+1));
+addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(cur()-1);if(e.key==='ArrowRight')go(cur()+1)});
+t.addEventListener('scroll',()=>{c.textContent=(cur()+1)+' / '+n},{passive:true});
+}
+</script>
+</body>
+</html>
